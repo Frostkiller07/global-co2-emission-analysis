@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secrets
+.env
+
+# OS / editor
+.DS_Store
+.vscode/
+
+# Local databases
+data/*.db
+
+# Data outputs (keep cleaned csvs out of git; re-generate via scripts)
+data/processed/*.csv
+
